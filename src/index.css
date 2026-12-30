@@ -43,3 +43,30 @@ body { margin: 0; font-family: system-ui, sans-serif; }
   font-weight: 600;
   cursor: pointer;
 }
+
+.series-list {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(220px, 1fr));
+  gap: 16px;
+  padding: 24px 32px;
+}
+
+.series-card {
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: 12px;
+  padding: 16px;
+}
+
+.series-card h3 { margin: 0 0 8px; }
+.series-card p { margin: 4px 0; color: var(--text-soft); }
+
+.series-card--watched { border-color: var(--accent); }
+
+.series-card__actions {
+  display: flex;
+  gap: 8px;
+  margin-top: 12px;
+}
+
+.btn--danger { background: #c0392b; color: #fff; }
