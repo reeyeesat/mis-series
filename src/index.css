@@ -70,3 +70,45 @@ body { margin: 0; font-family: system-ui, sans-serif; }
 }
 
 .btn--danger { background: #c0392b; color: #fff; }
+
+.series-form {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: flex-start;
+  gap: 12px;
+  margin: 24px 32px 0;
+  padding: 16px;
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: 12px;
+}
+
+.series-form input[type='text'],
+.series-form input[type='number'],
+.series-form select {
+  padding: 8px 12px;
+  border: 1px solid var(--border);
+  border-radius: 8px;
+  background: var(--bg);
+  color: var(--text);
+  font: inherit;
+}
+
+.series-form input[type='text'] { flex: 1; min-width: 180px; }
+.series-form input[type='number'] { width: 120px; }
+
+.series-form label {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  padding-top: 8px;
+}
+
+.form-error {
+  display: block;
+  margin-top: 4px;
+  color: #c0392b;
+  font-size: 0.85rem;
+}
+
+.form-field { display: flex; flex-direction: column; }
