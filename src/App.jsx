@@ -1,8 +1,12 @@
+import Header from "./components/Header"
+import { ThemeProvider } from "./context/ThemeProvider"
 
 
 function App() {
   return (
-    <h1>Mis series</h1>
+    <ThemeProvider>
+      <Header/>
+    </ThemeProvider>
   )
 }
 
